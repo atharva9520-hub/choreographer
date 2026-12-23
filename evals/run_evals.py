@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 
 from dateutil.rrule import rrulestr
 
-from chorebot.assistant import _replace_me
+from chorebot.assistant import postprocess
 from chorebot.llm import LLM, ToolCall, build_system_prompt, format_message
 from chorebot.logic import RRULE_START, ChoreBook
 from chorebot.storage import MemoryStore
@@ -65,9 +65,10 @@ def eval_today():
 
 # ---------------- comparing an answer to the expected one ----------------
 def _same_freq(a: str, b: str) -> bool:
+    from chorebot.logic import parse_frequency
     try:
-        ra = rrulestr(a.upper().removeprefix("RRULE:"), dtstart=RRULE_START)
-        rb = rrulestr(b.upper().removeprefix("RRULE:"), dtstart=RRULE_START)
+        ra = rrulestr(parse_frequency(a), dtstart=RRULE_START)
+        rb = rrulestr(parse_frequency(b), dtstart=RRULE_START)
         return list(ra[:20]) == list(rb[:20])
     except Exception:  # noqa: BLE001
         return False
@@ -92,7 +93,7 @@ def _same(key: str, want, got, book: ChoreBook, today) -> bool:
         g, w = book.find_chore(str(got)), book.find_chore(str(want))
         if g or w:
             return bool(g and w and g["name"] == w["name"])
-        g, w = str(got).lower(), str(want).lower()
+        g, w = str(got).lower().replace(" ", ""), str(want).lower().replace(" ", "")
         return w in g or g in w  # new chore: 'plants' ~ 'water plants'
     if key in ("people", "add_people", "remove_people", "names"):
         return sorted(_member(book, x) for x in got) == sorted(_member(book, x) for x in want)
@@ -198,7 +199,7 @@ def run(llm: LLM, cases=CASES, pause: float = 0.0, verbose: bool = True, variant
             continue
         except Exception as e:  # noqa: BLE001
             calls, err = [], f"{type(e).__name__}: {e}"[:200]
-        calls = [ToolCall(c.name, _replace_me(c.args, case.sender)) for c in calls]  # same as the live bot
+        calls = postprocess(calls, case.sender, case.text, case.history if v["history"] else None)  # as live bot
         ok = not err and check(case, calls, book, today)
         tin, tout = getattr(llm, "last_usage", (0, 0)) or (0, 0)
         row = Row(model_name, variant, case.category, case.sender, case.text, ok,
@@ -230,8 +231,8 @@ def _pct(x):
 
 def summarize(rows: list[Row]) -> dict:
     all_rows, rows = rows, scored(rows)
-    chat = [r for r in rows if r.category == "chitchat"]
-    action = [r for r in rows if r.category != "chitchat"]
+    chat = [r for r in rows if r.category.startswith("chitchat")]
+    action = [r for r in rows if not r.category.startswith("chitchat")]
     lat = sorted(r.latency_s for r in rows)
     return {
         "n": len(rows),
@@ -314,6 +315,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pause", type=float, default=2.5, help="seconds between calls (free-tier rate limits)")
     ap.add_argument("--resume", default="", help="results .json from an earlier run: reuse its answered cases")
+    ap.add_argument("--categories", default="", help="only these categories, comma-separated (e.g. followup)")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args()
 
@@ -333,6 +335,9 @@ def main():
     json_path = out / f"{stamp}.json"
 
     cases = CASES[: args.limit] if args.limit else CASES
+    if args.categories:
+        wanted = {c.strip() for c in args.categories.split(",")}
+        cases = [c for c in cases if c.category in wanted]
     all_rows: list[Row] = []
 
     def save(extra: list[Row] = ()):  # write after every answer so a stop never loses work

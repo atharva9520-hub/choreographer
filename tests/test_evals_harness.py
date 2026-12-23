@@ -28,7 +28,8 @@ class Perfect(LLM):
         for c in CASES:
             if c.text == text:
                 self.last_usage = (100, 10)
-                return [ToolCall(n, resolve(a, eval_today())) for n, a in c.expected]
+                return [ToolCall(n, resolve(a, eval_today()) or ({"text": "How often?"} if n == "reply" else {}))
+                        for n, a in c.expected]
         return []
 
 
@@ -38,7 +39,7 @@ def test_perfect_model_scores_100_and_report_renders():
     s = summarize(rows)
     assert s["false_trigger_rate"] == 0 and s["missed_rate"] == 0 and s["avg_tokens_in"] == 100
     md = report(rows)
-    assert "| perfect | full | 116/116 | 100.0%" in md and "## Accuracy by category" in md
+    assert f"| perfect | full | {len(CASES)}/{len(CASES)} | 100.0%" in md and "## Accuracy by category" in md
 
 
 def test_silent_model_scores_only_chitchat():
@@ -48,7 +49,7 @@ def test_silent_model_scores_only_chitchat():
     rows = run(Silent(), verbose=False)
     s = summarize(rows)
     assert s["missed_rate"] == 1.0 and s["false_trigger_rate"] == 0.0
-    assert abs(s["accuracy"] - sum(c.category == "chitchat" for c in CASES) / len(CASES)) < 1e-9
+    assert abs(s["accuracy"] - sum(c.category.startswith("chitchat") for c in CASES) / len(CASES)) < 1e-9
 
 
 def test_cases_are_held_out_from_prompt_examples():

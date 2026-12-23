@@ -45,7 +45,7 @@ TOOLS = [
      "parameters": {"type": "object", "properties": {"member": _STR}, "required": ["member"]}},
     {"name": "undo_last", "description": "Take back the sender's latest logged chore/busy entry, or the latest one "
                                          "about `member`.",
-     "parameters": {"type": "object", "properties": {"member": _STR}}},
+     "parameters": {"type": "object", "properties": {"member": {"type": ["string", "null"]}}}},
     {"name": "show_schedule", "description": "Show tasks for today / this week / next week, optionally one person's.",
      "parameters": {"type": "object", "properties": {
          "when": {"type": "string", "enum": ["today", "this_week", "next_week"]}, "member": _STR},
@@ -62,8 +62,9 @@ TOOLS = [
      "parameters": {"type": "object", "properties": {"name": _STR}, "required": ["name"]}},
     {"name": "add_member", "description": "Add other roommates by name.",
      "parameters": {"type": "object", "properties": {"names": _PEOPLE}, "required": ["names"]}},
-    {"name": "reply", "description": "Say something without changing anything: one short clarifying question, or "
-                                     "how-to help. Not for chit-chat.",
+    {"name": "reply", "description": "ONLY to ask one short clarifying question about a chore request that is "
+                                     "missing a detail, or to answer a question about using this bot. Never for "
+                                     "greetings, thanks, plans, complaints, or anything not about chores.",
      "parameters": {"type": "object", "properties": {"text": _STR}, "required": ["text"]}},
 ]
 
@@ -101,8 +102,10 @@ Today: {today:%A} {today.isoformat()}. Dates: {week}.
 Sender: {sender or 'UNREGISTERED (only register_member applies)'}. Members: {', '.join(members) or 'none yet'}.
 Chores: {'; '.join(chores) or 'none yet'}.
 Rules:
-- Not about chores -> no tool. Problems with things (a broken trash can, a noisy dishwasher) are not chores.
+- Not about chores -> NO tool at all (not even reply). Greetings, thanks, food, plans, rent, broken or noisy
+  things (a broken trash can, a weird dishwasher noise) are not chores. Staying silent is always safe.
 - I/me/my/main/maine = the sender. Map nicknames/typos to members and to existing chore names.
+  Hindi: pocha = mop, bartan = dishes, kachra = trash, jhadu = sweeping.
 - Someone DID a task that isn't in the list -> mark_done as a one-off. Never ask whether to make it a chore.
 - Use the recent conversation for 'it', 'he', 'same for', and answers to your own questions.
 - Several tool calls or several mark_done entries per message are fine.

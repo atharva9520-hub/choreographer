@@ -225,6 +225,25 @@ CASES: list[Case] = [
     C("chitchat", "Ari", "thanks!", []),
     C("chitchat", "Yuvraj", "wifi password?", []),
     C("chitchat", "Atharva", "ordering pizza, who's in", []),
+
+    # ---- added after tuning the reply filter (Nov 2), never seen during development ----
+    C("chitchat_new", "Ari", "we should add more plants to the living room", []),
+    C("chitchat_new", "Yuvraj", "change of plans, dinner at 8", []),
+    C("chitchat_new", "Atharva", "every time I come home the sink is full lol", []),
+    C("chitchat_new", "Ari", "can we move the couch this weekend?", []),
+    C("chitchat_new", "Yuvraj", "my turn to pick the movie", []),
+    C("chitchat_new", "Atharva", "rest in peace my phone battery", []),
+    C("chitchat_new", "Ari", "who took my yogurt from the fridge 😤", []),
+    C("chitchat_new", "Yuvraj", "happy birthday Ari!! 🎉", []),
+    C("chitchat_new", "Atharva", "the vacuum cleaner battery died", []),
+    C("chitchat_new", "Ari", "should we get a cleaner once a month? thoughts?", []),
+    C("chitchat_new", "Yuvraj", "track meet tomorrow, wish me luck", []),
+    C("chitchat_new", "Atharva", "chai anyone?", []),
+    C("log_self", "Yuvraj", "swept the balcony just now", [("mark_done", {"entries": [{"member": "Yuvraj"}]})]),
+    C("log_other", "Ari", "atharva scrubbed the bathtub", [("mark_done", {"entries": [{"member": "Atharva"}]})]),
+    C("hinglish", "Atharva", "Ari ne kachra phenk diya", done(("Ari", "trash"))),
+    C("chore_new", "Yuvraj", "add descaling the kettle every month on the 15th",
+      [("set_chore", {"name": "kettle", "frequency": "FREQ=MONTHLY;BYMONTHDAY=15"})]),
 ]
 
 CATEGORIES = sorted({c.category for c in CASES})

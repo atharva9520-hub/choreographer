@@ -6,6 +6,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import json
+import re
 
 from .llm import CONFIRM_TOOLS, LLM, ToolCall, build_system_prompt, format_message
 from .logic import ChoreBook, monday_of, parse_frequency
@@ -37,6 +38,7 @@ class Assistant:
         chores = [self.book.describe(c) for c in self.book.chores()]
         prompt = build_system_prompt(today, sender, self.book.member_names(), chores)
         calls = self.llm.parse(format_message(sender, text, history, replied_to), prompt)
+        calls = postprocess(calls, sender, text, history, replied_to)
         res = self._handle_calls(calls, sender, text, telegram_id, today)
         self._record(sender or str(telegram_id), text, calls, res)
         return res
@@ -55,8 +57,6 @@ class Assistant:
     def _handle_calls(self, calls: list[ToolCall], sender, text, telegram_id, today) -> "Result":
         if not calls:
             return Result()
-        if sender:  # models sometimes pass "me"/"I" instead of the sender's name
-            calls = [ToolCall(c.name, _replace_me(c.args, sender)) for c in calls]
 
         if sender is None:
             reg = [c for c in calls if c.name == "register_member"]
@@ -266,3 +266,31 @@ def _replace_me(value, sender: str):
     if isinstance(value, dict):
         return {k: (v if k in ("text", "question", "sql") else _replace_me(v, sender)) for k, v in value.items()}
     return value
+
+
+# Words that signal someone is asking the bot to do something (so a clarifying question is welcome).
+_INTENT = re.compile(r"\b(add|assign|schedule|every|each|daily|weekly|monthly|turns?|rotate|remove|delete|track|"
+                     r"chores?|rest|undo|change|move|swap|instead|from now on|bot)\b", re.IGNORECASE)
+
+
+def postprocess(calls: list[ToolCall], sender: str | None, text: str, history: list[str] | None = None,
+                replied_to: str = "") -> list[ToolCall]:
+    """Deterministic clean-up applied to every model answer (the live bot and the benchmark both use this).
+
+    - "me"/"I" in arguments -> the sender's name
+    - drop empty replies, and drop unprompted replies to ordinary chat: in a group chat an unwanted message
+      is worse than silence. A reply is kept only if the bot was addressed, the bot just asked something,
+      the message reads like a request, or the reply comes with a real action.
+    """
+    if sender:
+        calls = [ToolCall(c.name, _replace_me(c.args, sender)) for c in calls]
+    acting = [c for c in calls if c.name != "reply"]
+    last_bot = next((h for h in reversed(history or []) if h.startswith("Bot:")), "")
+    bot_asked = bool(history) and history[-1].startswith("Bot:") and "?" in last_bot
+    welcome = bool(acting) or bool(replied_to) or bot_asked or bool(_INTENT.search(text))
+    kept = []
+    for c in calls:
+        if c.name == "reply" and (not str(c.args.get("text", "")).strip() or not welcome):
+            continue
+        kept.append(c)
+    return kept

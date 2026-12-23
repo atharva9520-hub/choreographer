@@ -3,12 +3,22 @@ from __future__ import annotations
 
 import difflib
 import json
+import re
 import uuid
 from datetime import date, datetime, timedelta
 
 from dateutil.rrule import rrulestr
 
-RRULE_START = datetime(2026, 1, 5)  # fixed Monday so "every 2 weeks" stays stable
+RRULE_START = datetime(2026, 1, 5)
+
+# word (prefix) -> chore names it can mean, tried in order against the house's chores
+CHORE_ALIASES = {
+    "pocha": ["mop", "mopping"], "mopp": ["mop", "mopping"], "pochha": ["mop", "mopping"],
+    "bartan": ["dishwasher", "dishes"], "dish": ["dishwasher", "dishes"],
+    "kachra": ["trash", "garbage"], "garbage": ["trash", "garbage"], "bin": ["trash", "garbage"],
+    "trash": ["trash", "garbage"], "hoover": ["vacuum", "vacuuming"], "vacc": ["vacuum", "vacuuming"],
+    "vacu": ["vacuum", "vacuuming"], "jhadu": ["vacuum", "sweep", "sweeping"],
+}  # fixed Monday so "every 2 weeks" stays stable
 
 
 def monday_of(d: date) -> date:
@@ -25,7 +35,9 @@ def _split(s: str) -> list[str]:
 
 def parse_frequency(freq: str) -> str:
     """Validate an RRULE like 'FREQ=WEEKLY;BYDAY=SA'. Returns it normalised or raises ValueError."""
-    freq = freq.strip().removeprefix("RRULE:").upper()
+    freq = freq.strip().upper().replace(" ", "").removeprefix("RRULE:")
+    if freq.split(";")[0] in ("DAILY", "WEEKLY", "MONTHLY", "YEARLY"):  # models sometimes drop 'FREQ='
+        freq = "FREQ=" + freq
     try:
         rule = rrulestr(freq, dtstart=RRULE_START)
     except Exception as e:  # noqa: BLE001
@@ -64,9 +76,11 @@ class ChoreBook:
         prefix = [n for n in lookup if len(key) >= 3 and n.startswith(key)]
         if len(prefix) == 1:
             return lookup[prefix[0]]
-        close = difflib.get_close_matches(key, list(lookup), n=1, cutoff=0.75)
-        if close:
-            return lookup[close[0]]
+        # typos: take the clearly-best similar name ('athra' -> Atharva, 'arii' -> Ari)
+        scored = sorted(((max(difflib.SequenceMatcher(None, key, n).ratio(),
+                              difflib.SequenceMatcher(None, n, key).ratio()), n) for n in lookup), reverse=True)
+        if scored and scored[0][0] >= 0.6 and (len(scored) == 1 or scored[0][0] - scored[1][0] >= 0.15):
+            return lookup[scored[0][1]]
         raise ValueError(f"I don't know anyone called '{name}'. Members: {', '.join(names) or 'none yet'}")
 
     def chores(self, active_only=True) -> list[dict]:
@@ -85,7 +99,16 @@ class ChoreBook:
         if len(stem) == 1:
             return lookup[stem[0]]
         close = difflib.get_close_matches(key, list(lookup), n=1, cutoff=0.7)
-        return lookup[close[0]] if close else None
+        if close:
+            return lookup[close[0]]
+        # everyday and Hindi words for common chores ('pocha' -> mop, 'hoovered' -> vacuum)
+        words = re.findall(r"[a-z]+", key)
+        for alias, names in CHORE_ALIASES.items():
+            if any(w.startswith(alias) for w in words):
+                for n in names:
+                    if n in lookup:
+                        return lookup[n]
+        return None
 
     def pool(self, chore: dict) -> list[str]:
         """People who share this chore, in member order. Empty 'members' means everyone."""

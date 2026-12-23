@@ -216,3 +216,15 @@ def test_history_is_passed_to_model(env, house):
     llm.parse = lambda message, prompt: seen.setdefault("m", message) and []
     a.handle_message("and who did it before that?", 1, history=["Atharva: who did the mopping?", "Bot: Yuvraj"])
     assert "Recent conversation" in seen["m"] and "who did the mopping?" in seen["m"]
+
+
+def test_postprocess_drops_unwanted_replies():
+    from chorebot.assistant import postprocess
+    r = [ToolCall("reply", {"text": "Who wants pizza?"})]
+    assert postprocess(r, "Ari", "ordering pizza, who's in") == []
+    assert postprocess([ToolCall("reply", {"text": ""})], "Ari", "add laundry") == []
+    assert postprocess(r, "Ari", "add laundry") == r                       # reads like a request
+    assert postprocess(r, "Ari", "every sunday", ["Bot: How often?"]) == r   # answering the bot
+    assert postprocess(r, "Ari", "hmm", replied_to="Bot message") == r      # replying to the bot
+    done = [ToolCall("mark_done", {"entries": [{"member": "me", "chore": "mop"}]})]
+    assert postprocess(done, "Ari", "mopped")[0].args["entries"][0]["member"] == "Ari"

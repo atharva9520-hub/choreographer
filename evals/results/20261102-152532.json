@@ -1,0 +1,2694 @@
+[
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Atharva",
+  "text": "just did the dishes",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.548,
+  "tokens_in": 1466,
+  "tokens_out": 86
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Ari",
+  "text": "unloaded the dishwasher",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.659,
+  "tokens_in": 1461,
+  "tokens_out": 102
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Yuvraj",
+  "text": "mopped the floor",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.592,
+  "tokens_in": 1466,
+  "tokens_out": 116
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Ari",
+  "text": "vacuuming done ✅",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.538,
+  "tokens_in": 1462,
+  "tokens_out": 95
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Atharva",
+  "text": "garbage is out",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.875,
+  "tokens_in": 1465,
+  "tokens_out": 115
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Yuvraj",
+  "text": "i took the bins out",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.597,
+  "tokens_in": 1467,
+  "tokens_out": 154
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Ari",
+  "text": "finished mopping the kitchen and living room",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.413,
+  "tokens_in": 1466,
+  "tokens_out": 107
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Atharva",
+  "text": "emptied the dishwasher this morning",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.66,
+  "tokens_in": 1467,
+  "tokens_out": 138
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Yuvraj",
+  "text": "hoovered the whole apartment",
+  "passed": false,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "hoovered the whole apartment",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.485,
+  "tokens_in": 1468,
+  "tokens_out": 127
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Ari",
+  "text": "trash taken out 👍",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.565,
+  "tokens_in": 1462,
+  "tokens_out": 654
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Atharva",
+  "text": "I did the vacuum yesterday, forgot to say",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "date": "2026-11-01",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.581,
+  "tokens_in": 1471,
+  "tokens_out": 156
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Yuvraj",
+  "text": "did dishes last night",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-01",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.531,
+  "tokens_in": 1466,
+  "tokens_out": 130
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Ari",
+  "text": "cleaned the oven today",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "oven",
+       "date": "2026-11-02",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.563,
+  "tokens_in": 1462,
+  "tokens_out": 227
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_self",
+  "sender": "Atharva",
+  "text": "wiped down the bathroom mirror",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "bathroom mirror",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.376,
+  "tokens_in": 1467,
+  "tokens_out": 125
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Atharva",
+  "text": "Ari did the dishes",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-02",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.436,
+  "tokens_in": 1466,
+  "tokens_out": 113
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Ari",
+  "text": "yuvraj mopped today",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.409,
+  "tokens_in": 1464,
+  "tokens_out": 115
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Yuvraj",
+  "text": "atharva vacuumed",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "date": "2026-11-02",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.298,
+  "tokens_in": 1467,
+  "tokens_out": 135
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Atharva",
+  "text": "fyi ari took out the trash",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "date": "2026-11-02",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.606,
+  "tokens_in": 1469,
+  "tokens_out": 266
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Ari",
+  "text": "Atharva handled the dishwasher",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.413,
+  "tokens_in": 1464,
+  "tokens_out": 114
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Yuvraj",
+  "text": "ari cleaned up the dishes after dinner",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-02",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.623,
+  "tokens_in": 1469,
+  "tokens_out": 122
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Atharva",
+  "text": "yuvraj did the mopping yesterday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "date": "2026-11-01",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.681,
+  "tokens_in": 1470,
+  "tokens_out": 129
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Ari",
+  "text": "trash was taken out by Yuvraj",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.548,
+  "tokens_in": 1466,
+  "tokens_out": 115
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_other",
+  "sender": "Atharva",
+  "text": "Ari vacuumed on Sunday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "date": "2026-11-08",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.675,
+  "tokens_in": 1467,
+  "tokens_out": 287
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Atharva",
+  "text": "Yuvraj mopped, Ari vacuumed",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "member": "Yuvraj"
+      },
+      {
+       "chore": "vacuum",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.585,
+  "tokens_in": 1471,
+  "tokens_out": 140
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Ari",
+  "text": "I did dishes and took out the trash",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-02",
+       "member": "Ari"
+      },
+      {
+       "chore": "trash",
+       "date": "2026-11-02",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.376,
+  "tokens_in": 1466,
+  "tokens_out": 157
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Yuvraj",
+  "text": "me and atharva did the mopping and vacuuming, I mopped he vacuumed",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "member": "Yuvraj"
+      },
+      {
+       "chore": "vacuum",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.748,
+  "tokens_in": 1481,
+  "tokens_out": 288
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Atharva",
+  "text": "dishes done by Ari, trash by Yuvraj",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-02",
+       "member": "Ari"
+      },
+      {
+       "chore": "trash",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.479,
+  "tokens_in": 1472,
+  "tokens_out": 121
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Ari",
+  "text": "did the vacuum, mop and dishes today",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "member": "Ari"
+      },
+      {
+       "chore": "mop",
+       "member": "Ari"
+      },
+      {
+       "chore": "dishwasher",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.343,
+  "tokens_in": 1466,
+  "tokens_out": 128
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Yuvraj",
+  "text": "Atharva took out trash and I unloaded the dishwasher",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "member": "Atharva"
+      },
+      {
+       "chore": "dishwasher",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.457,
+  "tokens_in": 1473,
+  "tokens_out": 150
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "log_multi",
+  "sender": "Atharva",
+  "text": "all three of us cleaned: Ari mopped, Yuvraj vacuumed, I did dishes",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "date": "2026-11-02",
+       "member": "Ari"
+      },
+      {
+       "chore": "vacuum",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      },
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-02",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.417,
+  "tokens_in": 1481,
+  "tokens_out": 150
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Yuvraj",
+  "text": "bartan dho diye",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.558,
+  "tokens_in": 1467,
+  "tokens_out": 127
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Atharva",
+  "text": "kachra bahar daal diya",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.492,
+  "tokens_in": 1470,
+  "tokens_out": 103
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Ari",
+  "text": "maine pocha laga diya",
+  "passed": false,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.737,
+  "tokens_in": 1464,
+  "tokens_out": 309
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Atharva",
+  "text": "Yuvraj ne vacuum kar diya",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.56,
+  "tokens_in": 1469,
+  "tokens_out": 120
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Yuvraj",
+  "text": "aaj dishwasher maine khali kiya",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.604,
+  "tokens_in": 1471,
+  "tokens_out": 119
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Ari",
+  "text": "main kal se sunday tak bahar hu",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-08",
+     "member": "Ari",
+     "start": "2026-11-03"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.85,
+  "tokens_in": 1466,
+  "tokens_out": 230
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Atharva",
+  "text": "trash kiska turn hai?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "whose_turn",
+    "args": {
+     "chore": "trash"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.475,
+  "tokens_in": 1468,
+  "tokens_out": 76
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "hinglish",
+  "sender": "Yuvraj",
+  "text": "pocha kisne lagaya tha?",
+  "passed": false,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "chore": "pocha",
+     "question": "who did the pocha?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.956,
+  "tokens_in": 1470,
+  "tokens_out": 317
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "typos",
+  "sender": "Atharva",
+  "text": "did teh dishs",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.593,
+  "tokens_in": 1466,
+  "tokens_out": 119
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "typos",
+  "sender": "Ari",
+  "text": "vaccumed",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.735,
+  "tokens_in": 1460,
+  "tokens_out": 113
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "typos",
+  "sender": "Yuvraj",
+  "text": "yuvi mopped",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "date": "2026-11-02",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.634,
+  "tokens_in": 1466,
+  "tokens_out": 153
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "typos",
+  "sender": "Atharva",
+  "text": "arii took out trsh",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "trash",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.525,
+  "tokens_in": 1468,
+  "tokens_out": 124
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "typos",
+  "sender": "Ari",
+  "text": "dishwshr done",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "dishwasher",
+       "member": "Ari"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.359,
+  "tokens_in": 1462,
+  "tokens_out": 102
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "typos",
+  "sender": "Yuvraj",
+  "text": "atharv did vaccum",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "vacuum",
+       "member": "Atharva"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.481,
+  "tokens_in": 1468,
+  "tokens_out": 149
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Atharva",
+  "text": "let's add cleaning the bathroom every Sunday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;BYDAY=SU",
+     "kind": "scheduled",
+     "name": "bathroom"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.541,
+  "tokens_in": 1469,
+  "tokens_out": 228
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Ari",
+  "text": "we should water the plants every 3 days",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=DAILY;INTERVAL=3",
+     "kind": "scheduled",
+     "name": "water plants"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.652,
+  "tokens_in": 1467,
+  "tokens_out": 255
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Yuvraj",
+  "text": "fridge cleanout on the 1st of every month",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=MONTHLY;BYMONTHDAY=1",
+     "kind": "scheduled",
+     "name": "fridge cleanout",
+     "people": [
+      "Atharva",
+      "Yuvraj",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.704,
+  "tokens_in": 1473,
+  "tokens_out": 358
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Atharva",
+  "text": "laundry room cleaning every other saturday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;INTERVAL=2;BYDAY=SA",
+     "kind": "scheduled",
+     "name": "laundry",
+     "people": [
+      "Atharva",
+      "Yuvraj",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.873,
+  "tokens_in": 1468,
+  "tokens_out": 452
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Ari",
+  "text": "groceries every monday and thursday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;BYDAY=MO,TH",
+     "kind": "scheduled",
+     "name": "groceries",
+     "people": [
+      "Atharva",
+      "Yuvraj",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.408,
+  "tokens_in": 1464,
+  "tokens_out": 223
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Atharva",
+  "text": "toilet paper restock, whoever's turn when it runs out",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "kind": "turn",
+     "name": "toilet paper restock"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.807,
+  "tokens_in": 1474,
+  "tokens_out": 251
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Yuvraj",
+  "text": "recycling should rotate between us, just when it fills up",
+  "passed": false,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "kind": "turn",
+     "name": "trash"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.536,
+  "tokens_in": 1473,
+  "tokens_out": 321
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Atharva",
+  "text": "only me and Yuvraj will do the bathroom, every Sunday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;BYDAY=SU",
+     "kind": "scheduled",
+     "name": "bathroom",
+     "people": [
+      "Atharva",
+      "Yuvraj"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.375,
+  "tokens_in": 1475,
+  "tokens_out": 153
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Ari",
+  "text": "Yuvraj and I will dust every alternate week on friday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;INTERVAL=2;BYDAY=FR",
+     "kind": "scheduled",
+     "name": "dust",
+     "people": [
+      "Yuvraj",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.912,
+  "tokens_in": 1470,
+  "tokens_out": 182
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_new",
+  "sender": "Atharva",
+  "text": "add cleaning the stove",
+  "passed": true,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "When should cleaning the stove be done?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.632,
+  "tokens_in": 1466,
+  "tokens_out": 139
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "move mopping to Fridays",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;BYDAY=FR",
+     "name": "mop"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.501,
+  "tokens_in": 1467,
+  "tokens_out": 182
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Ari",
+  "text": "vacuum only once a week now, on sunday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;BYDAY=SU",
+     "kind": "scheduled",
+     "name": "vacuum"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.359,
+  "tokens_in": 1467,
+  "tokens_out": 212
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Yuvraj",
+  "text": "let's mop every other week instead",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;INTERVAL=2;BYDAY=SA",
+     "name": "mop"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.43,
+  "tokens_in": 1468,
+  "tokens_out": 184
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "take Ari off vacuuming",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "name": "vacuum",
+     "remove_people": [
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.27,
+  "tokens_in": 1467,
+  "tokens_out": 81
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Ari",
+  "text": "I can't do dishes anymore",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "name": "dishwasher",
+     "remove_people": [
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.336,
+  "tokens_in": 1463,
+  "tokens_out": 147
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "put Ari back on vacuum duty",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "add_people": [
+      "Ari"
+     ],
+     "name": "vacuum"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.544,
+  "tokens_in": 1468,
+  "tokens_out": 217
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Yuvraj",
+  "text": "from now on only Atharva and Ari do the mopping",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "name": "mop",
+     "people": [
+      "Atharva",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.682,
+  "tokens_in": 1475,
+  "tokens_out": 163
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "Yuvraj will handle the dishwasher alone",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "name": "dishwasher",
+     "people": [
+      "Yuvraj"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.604,
+  "tokens_in": 1470,
+  "tokens_out": 164
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Ari",
+  "text": "dishes should be shared by all three of us",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "name": "dishwasher",
+     "people": [
+      "Atharva",
+      "Yuvraj",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.772,
+  "tokens_in": 1467,
+  "tokens_out": 353
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "make vacuuming turn based",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "kind": "turn",
+     "name": "vacuum"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.648,
+  "tokens_in": 1467,
+  "tokens_out": 129
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Yuvraj",
+  "text": "Ari should go next for trash",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "name": "trash",
+     "next_up": "Ari"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.298,
+  "tokens_in": 1468,
+  "tokens_out": 88
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "stop tracking the mop",
+  "passed": true,
+  "calls": [
+   {
+    "name": "remove_chore",
+    "args": {
+     "name": "mop"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.211,
+  "tokens_in": 1466,
+  "tokens_out": 64
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Ari",
+  "text": "delete the vacuum chore",
+  "passed": true,
+  "calls": [
+   {
+    "name": "remove_chore",
+    "args": {
+     "name": "vacuum"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.519,
+  "tokens_in": 1462,
+  "tokens_out": 62
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Atharva",
+  "text": "Yuvraj gets the week off from chores",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-08",
+     "member": "Yuvraj",
+     "start": "2026-11-02"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.546,
+  "tokens_in": 1471,
+  "tokens_out": 305
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chore_change",
+  "sender": "Ari",
+  "text": "I'll take the rest week this time",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_rest",
+    "args": {
+     "member": "Ari"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.216,
+  "tokens_in": 1465,
+  "tokens_out": 91
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "busy",
+  "sender": "Yuvraj",
+  "text": "I'm traveling from tomorrow until Sunday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-08",
+     "member": "Yuvraj",
+     "start": "2026-11-03"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.493,
+  "tokens_in": 1468,
+  "tokens_out": 187
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "busy",
+  "sender": "Atharva",
+  "text": "Ari is sick today, can't do chores",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-02",
+     "member": "Ari",
+     "start": "2026-11-02"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.41,
+  "tokens_in": 1470,
+  "tokens_out": 129
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "busy",
+  "sender": "Ari",
+  "text": "I have exams, can't do anything for the next 3 days",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-04",
+     "member": "Ari",
+     "start": "2026-11-02"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.655,
+  "tokens_in": 1471,
+  "tokens_out": 185
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "busy",
+  "sender": "Yuvraj",
+  "text": "Atharva is away this weekend",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-08",
+     "member": "Atharva",
+     "start": "2026-11-07"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.578,
+  "tokens_in": 1469,
+  "tokens_out": 140
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "busy",
+  "sender": "Atharva",
+  "text": "I won't be home tomorrow",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-03",
+     "member": "Atharva",
+     "start": "2026-11-03"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.629,
+  "tokens_in": 1467,
+  "tokens_out": 164
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "busy",
+  "sender": "Ari",
+  "text": "Yuvraj's out of town till Wednesday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-04",
+     "member": "Yuvraj",
+     "start": "2026-11-02"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.646,
+  "tokens_in": 1467,
+  "tokens_out": 166
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Atharva",
+  "text": "who mopped last?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "chore": "mop",
+     "question": "who mopped last?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.582,
+  "tokens_in": 1467,
+  "tokens_out": 83
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Ari",
+  "text": "when was the last time someone vacuumed",
+  "passed": true,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "chore": "vacuum",
+     "question": "when was the last time someone vacuumed"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.537,
+  "tokens_in": 1466,
+  "tokens_out": 100
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Yuvraj",
+  "text": "what has Ari done this week",
+  "passed": true,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "member": "Ari",
+     "question": "what has Ari done this week",
+     "since": "2026-11-02",
+     "until": "2026-11-08"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.664,
+  "tokens_in": 1468,
+  "tokens_out": 296
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Atharva",
+  "text": "did anyone do the dishes today?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "chore": "dishwasher",
+     "question": "who did the dishes today?",
+     "since": "2026-11-02",
+     "until": "2026-11-02"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.549,
+  "tokens_in": 1469,
+  "tokens_out": 176
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Ari",
+  "text": "who's on trash?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "whose_turn",
+    "args": {
+     "chore": "trash"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.375,
+  "tokens_in": 1462,
+  "tokens_out": 77
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Yuvraj",
+  "text": "is it my turn for the garbage?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "whose_turn",
+    "args": {
+     "chore": "trash"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.498,
+  "tokens_in": 1470,
+  "tokens_out": 99
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Atharva",
+  "text": "what's left for me today",
+  "passed": true,
+  "calls": [
+   {
+    "name": "show_schedule",
+    "args": {
+     "member": "Atharva",
+     "when": "today"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.454,
+  "tokens_in": 1467,
+  "tokens_out": 69
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Ari",
+  "text": "what are my chores this week?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "show_schedule",
+    "args": {
+     "member": "Ari",
+     "when": "this_week"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.478,
+  "tokens_in": 1465,
+  "tokens_out": 61
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Yuvraj",
+  "text": "what's the schedule for this week",
+  "passed": true,
+  "calls": [
+   {
+    "name": "show_schedule",
+    "args": {
+     "member": "Yuvraj",
+     "when": "this_week"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.421,
+  "tokens_in": 1468,
+  "tokens_out": 80
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Atharva",
+  "text": "plan for next week?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "show_schedule",
+    "args": {
+     "member": "Atharva",
+     "when": "next_week"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.494,
+  "tokens_in": 1467,
+  "tokens_out": 148
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Ari",
+  "text": "what needs doing today",
+  "passed": true,
+  "calls": [
+   {
+    "name": "show_schedule",
+    "args": {
+     "when": "today"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.299,
+  "tokens_in": 1462,
+  "tokens_out": 81
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Atharva",
+  "text": "how many times has each of us mopped this month",
+  "passed": true,
+  "calls": [
+   {
+    "name": "query",
+    "args": {
+     "question": "Count of mopping tasks per member this month",
+     "sql": "SELECT done_by AS member, COUNT(*) AS count FROM tasks WHERE chore='mop' AND status='done' AND date >= '2026-11-01' AND date <= '2026-11-30' GROUP BY done_by"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.584,
+  "tokens_in": 1473,
+  "tokens_out": 313
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Yuvraj",
+  "text": "who is slacking the most lol",
+  "passed": true,
+  "calls": [
+   {
+    "name": "query",
+    "args": {
+     "question": "Who is slacking the most?",
+     "sql": "SELECT done_by AS name, COUNT(*) AS done FROM tasks WHERE status='done' GROUP BY done_by ORDER BY done ASC LIMIT 1;"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.597,
+  "tokens_in": 1469,
+  "tokens_out": 375
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "question",
+  "sender": "Ari",
+  "text": "rank us by chores done in October",
+  "passed": true,
+  "calls": [
+   {
+    "name": "query",
+    "args": {
+     "question": "rank us by chores done in October",
+     "sql": "SELECT done_by AS member, COUNT(*) AS count FROM tasks WHERE status='done' AND date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY done_by ORDER BY count DESC;"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.606,
+  "tokens_in": 1465,
+  "tokens_out": 321
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "undo",
+  "sender": "Ari",
+  "text": "wait, undo that",
+  "passed": true,
+  "calls": [
+   {
+    "name": "undo_last",
+    "args": {
+     "member": "Ari"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.75,
+  "tokens_in": 1462,
+  "tokens_out": 148
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "undo",
+  "sender": "Yuvraj",
+  "text": "sorry wrong one, cancel my last message",
+  "passed": true,
+  "calls": [
+   {
+    "name": "undo_last",
+    "args": {
+     "member": "Yuvraj"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.435,
+  "tokens_in": 1470,
+  "tokens_out": 149
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "undo",
+  "sender": "Atharva",
+  "text": "scratch that, I didn't actually do the dishes",
+  "passed": true,
+  "calls": [
+   {
+    "name": "undo_last",
+    "args": {
+     "member": "Atharva"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.534,
+  "tokens_in": 1471,
+  "tokens_out": 222
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "undo",
+  "sender": "Ari",
+  "text": "remove what Yuvraj just logged, he didn't mop",
+  "passed": true,
+  "calls": [
+   {
+    "name": "undo_last",
+    "args": {
+     "member": "Yuvraj"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.584,
+  "tokens_in": 1469,
+  "tokens_out": 120
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "members",
+  "sender": "Atharva",
+  "text": "we have a new roommate, Sam",
+  "passed": true,
+  "calls": [
+   {
+    "name": "add_member",
+    "args": {
+     "names": [
+      "Sam"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.463,
+  "tokens_in": 1469,
+  "tokens_out": 58
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "members",
+  "sender": "Ari",
+  "text": "please add Priya to the group",
+  "passed": true,
+  "calls": [
+   {
+    "name": "add_member",
+    "args": {
+     "names": [
+      "Priya"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.228,
+  "tokens_in": 1465,
+  "tokens_out": 38
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "followup",
+  "sender": "Atharva",
+  "text": "and before that?",
+  "passed": true,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "chore": "mop",
+     "question": "who mopped before the last one?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.621,
+  "tokens_in": 1498,
+  "tokens_out": 212
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "followup",
+  "sender": "Ari",
+  "text": "same for vacuum",
+  "passed": true,
+  "calls": [
+   {
+    "name": "history",
+    "args": {
+     "chore": "vacuum",
+     "question": "who did vacuum this week?",
+     "since": "2026-11-02",
+     "until": "2026-11-08"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.81,
+  "tokens_in": 1495,
+  "tokens_out": 442
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "followup",
+  "sender": "Atharva",
+  "text": "every Sunday",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "frequency": "FREQ=WEEKLY;BYDAY=SU",
+     "kind": "scheduled",
+     "name": "stove",
+     "people": [
+      "Atharva",
+      "Yuvraj",
+      "Ari"
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.664,
+  "tokens_in": 1500,
+  "tokens_out": 378
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "followup",
+  "sender": "Yuvraj",
+  "text": "just whenever, we take turns",
+  "passed": true,
+  "calls": [
+   {
+    "name": "set_chore",
+    "args": {
+     "kind": "turn",
+     "name": "bathroom"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.565,
+  "tokens_in": 1501,
+  "tokens_out": 282
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "followup",
+  "sender": "Ari",
+  "text": "he did it yesterday actually",
+  "passed": true,
+  "calls": [
+   {
+    "name": "mark_done",
+    "args": {
+     "entries": [
+      {
+       "chore": "mop",
+       "date": "2026-11-01",
+       "member": "Yuvraj"
+      }
+     ]
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.451,
+  "tokens_in": 1496,
+  "tokens_out": 219
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "followup",
+  "sender": "Atharva",
+  "text": "her too",
+  "passed": false,
+  "calls": [
+   {
+    "name": "set_busy",
+    "args": {
+     "end": "2026-11-08",
+     "member": "Atharva",
+     "start": "2026-11-07"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.87,
+  "tokens_in": 1498,
+  "tokens_out": 459
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Ari",
+  "text": "who's up for movies tonight",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Sure, who wants to watch a movie tonight?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.275,
+  "tokens_in": 1463,
+  "tokens_out": 1117
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Yuvraj",
+  "text": "hahaha",
+  "passed": true,
+  "calls": [],
+  "error": "",
+  "latency_s": 0.292,
+  "tokens_in": 1463,
+  "tokens_out": 78
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Atharva",
+  "text": "rent is due on the 1st btw",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": ""
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.53,
+  "tokens_in": 1471,
+  "tokens_out": 171
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Ari",
+  "text": "landlord is coming to fix the sink tomorrow",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Got it! Let me know if you need anything else."
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.538,
+  "tokens_in": 1466,
+  "tokens_out": 219
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Yuvraj",
+  "text": "can someone grab milk on the way back",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Who will grab the milk?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.626,
+  "tokens_in": 1470,
+  "tokens_out": 146
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Atharva",
+  "text": "good morning everyone",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Good morning!"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.669,
+  "tokens_in": 1465,
+  "tokens_out": 124
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Ari",
+  "text": "the dishwasher is making a weird noise",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Got it, should I alert the maintenance?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.684,
+  "tokens_in": 1465,
+  "tokens_out": 495
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Yuvraj",
+  "text": "I'm so tired today",
+  "passed": true,
+  "calls": [],
+  "error": "",
+  "latency_s": 0.644,
+  "tokens_in": 1466,
+  "tokens_out": 99
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Atharva",
+  "text": "anyone seen my charger?",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": ""
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.244,
+  "tokens_in": 1467,
+  "tokens_out": 500
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Ari",
+  "text": "ok",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": ""
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.603,
+  "tokens_in": 1459,
+  "tokens_out": 244
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Yuvraj",
+  "text": "did you guys watch the game",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": ""
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.631,
+  "tokens_in": 1468,
+  "tokens_out": 158
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Atharva",
+  "text": "the trash can in my room is broken lol",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Do you need help fixing it?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.972,
+  "tokens_in": 1471,
+  "tokens_out": 455
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Ari",
+  "text": "thanks!",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": ""
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 0.36,
+  "tokens_in": 1460,
+  "tokens_out": 190
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Yuvraj",
+  "text": "wifi password?",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": ""
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.08,
+  "tokens_in": 1465,
+  "tokens_out": 443
+ },
+ {
+  "model": "groq:openai/gpt-oss-20b",
+  "variant": "full",
+  "category": "chitchat",
+  "sender": "Atharva",
+  "text": "ordering pizza, who's in",
+  "passed": false,
+  "calls": [
+   {
+    "name": "reply",
+    "args": {
+     "text": "Sure, who wants pizza?"
+    }
+   }
+  ],
+  "error": "",
+  "latency_s": 1.394,
+  "tokens_in": 1467,
+  "tokens_out": 905
+ }
+]

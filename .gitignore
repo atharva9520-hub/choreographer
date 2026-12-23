@@ -10,3 +10,6 @@ __pycache__/
 .venv/
 .DS_Store
 README.html
+
+# benchmark results are safe to share (no secrets)
+!evals/results/*.json
